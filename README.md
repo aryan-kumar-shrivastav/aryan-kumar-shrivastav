@@ -8,10 +8,10 @@
 
 | LeetCode | Solved |
 |---|---|
-| Total | **33** |
-| Easy / Medium / Hard | 26 / 7 / 0 |
+| Total | **36** |
+| Easy / Medium / Hard | 27 / 9 / 0 |
 | Contest rating | — |
-| Global rank | 3,648,373 |
+| Global rank | 3,649,960 |
 
 ### 🔐 Cybersecurity
 
@@ -24,7 +24,7 @@
 | User / System owns | 0 / 0 |
 | Profile | [AARYAN747](https://app.hackthebox.com/users/4097253) |
 
-🌐 **[Full portfolio](https://aryan-kumar-shrivastav.github.io/aryan-kumar-shrivastav/)** · _synced 2026-12-23_
+🌐 **[Full portfolio](https://aryan-kumar-shrivastav.github.io/aryan-kumar-shrivastav/)** · _synced 2026-12-24_
 <!--STATS:END-->
 
 ## 🛠️ Currently learning
