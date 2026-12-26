@@ -11,7 +11,7 @@
 | Total | **36** |
 | Easy / Medium / Hard | 27 / 9 / 0 |
 | Contest rating | — |
-| Global rank | 3,480,687 |
+| Global rank | 3,481,735 |
 
 ### 🔐 Cybersecurity
 
@@ -24,7 +24,7 @@
 | User / System owns | 0 / 0 |
 | Profile | [AARYAN747](https://app.hackthebox.com/users/4097253) |
 
-🌐 **[Full portfolio](https://aryan-kumar-shrivastav.github.io/aryan-kumar-shrivastav/)** · _synced 2026-12-25_
+🌐 **[Full portfolio](https://aryan-kumar-shrivastav.github.io/aryan-kumar-shrivastav/)** · _synced 2026-12-26_
 <!--STATS:END-->
 
 ## 🛠️ Currently learning
